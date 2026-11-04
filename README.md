@@ -1,16 +1,101 @@
-<h1 align="center">Hi 👋, I'm Prabesh Lamichhane</h1>
-<h3 align="center">I am a Full-Stack Web Developer & Software Engineer dedicated to solving complex problems and engineering robust, scalable applications. Driven by a continuous learning mindset, I build real-world systems spanning modern web platforms, backend architectures, and desktop applications.</h3>
+<a href="https://www.prabeshlamichhane2004.com.np">
+  <img src="assets/header.svg" width="100%" alt="Prabesh Lamichhane — I build the APIs behind the app. Backend Developer at Navo Cloud Solution: Spring Boot and Kotlin on the backend, Android apps in Kotlin, websites in Next.js." />
+</a>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=prabesh2-004&label=Profile%20views&color=0e75b6&style=flat" alt="prabesh2-004" /> </p>
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/prabesh-lamichhane-55819a375/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/prabesh-lamichhane-55819a375/" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://www.prabeshlamichhane2004.com.np"><img src="https://img.shields.io/badge/Portfolio-0B0B0B?style=for-the-badge&logo=googlechrome&logoColor=7DD3A8" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/prabesh-lamichhane-55819a375"><img src="https://img.shields.io/badge/LinkedIn-0B0B0B?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzdERDNBOCI+PHBhdGggZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDItMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6Ii8+PC9zdmc+" alt="LinkedIn" /></a>
+  <a href="mailto:mrprabeshlc@gmail.com"><img src="https://img.shields.io/badge/Email-0B0B0B?style=for-the-badge&logo=gmail&logoColor=7DD3A8" alt="Email" /></a>
+  <a href="https://www.youtube.com/@60s_MV"><img src="https://img.shields.io/badge/YouTube-0B0B0B?style=for-the-badge&logo=youtube&logoColor=7DD3A8" alt="YouTube" /></a>
+  <a href="https://x.com/Prabesh_2004"><img src="https://img.shields.io/badge/@Prabesh__2004-0B0B0B?style=for-the-badge&logo=x&logoColor=7DD3A8" alt="X (Twitter)" /></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+<br />
 
+<img src="assets/section-about.svg" width="100%" alt="01 — About: Backend first. Full-stack when it counts." />
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=prabesh2-004&" alt="prabesh2-004" /></p>
+I'm a backend developer at **Navo Cloud Solution**, building services and REST APIs with **Spring Boot** and **Kotlin**. I'm also studying for a BCS (Hons) at IIMS College in Kathmandu. When a product needs more than an API, I build the rest too: Android apps in Kotlin and web frontends in Next.js.
 
+```kotlin
+val prabesh = Developer(
+    name     = "Prabesh Lamichhane",
+    role     = "Backend Developer @ Navo Cloud Solution",
+    backend  = listOf("Spring Boot", "Kotlin", "Java", "PostgreSQL"),
+    android  = listOf("Kotlin", "Jetpack Compose"),
+    web      = listOf("Next.js", "React", "TypeScript"),
+    learning = listOf("Apache Kafka", "WebSockets", "Nginx", "WebRTC"),
+    studying = "BCS (Hons) @ IIMS College, 2024 – 2028",
+    basedIn  = "Kathmandu, Nepal",
+)
+
+fun main() = println("Let's build something → mrprabeshlc@gmail.com")
+```
+
+<br />
+
+<img src="assets/section-stack.svg" width="100%" alt="02 — Stack: Toolbox" />
+
+<table>
+  <tr>
+    <td><code>backend</code></td>
+    <td><img src="https://skillicons.dev/icons?i=spring,kotlin,java&theme=dark" height="44" alt="Spring Boot, Kotlin, Java" /></td>
+  </tr>
+  <tr>
+    <td><code>android</code></td>
+    <td><img src="https://skillicons.dev/icons?i=kotlin,androidstudio&theme=dark" height="44" alt="Kotlin, Android Studio" /></td>
+  </tr>
+  <tr>
+    <td><code>web</code></td>
+    <td><img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind&theme=dark" height="44" alt="Next.js, React, TypeScript, JavaScript, Tailwind CSS" /></td>
+  </tr>
+  <tr>
+    <td><code>data</code></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,supabase&theme=dark" height="44" alt="PostgreSQL, MongoDB, Redis, Supabase" /></td>
+  </tr>
+  <tr>
+    <td><code>tools</code></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,git,github,linux,postman,figma&theme=dark" height="44" alt="Docker, Git, GitHub, Linux, Postman, Figma" /></td>
+  </tr>
+  <tr>
+    <td><code>learning</code></td>
+    <td>Apache Kafka · WebSockets · Nginx · WebRTC</td>
+  </tr>
+</table>
+
+<br />
+
+<img src="assets/section-work.svg" width="100%" alt="03 — Work: Selected projects" />
+
+<a href="https://www.prabeshlamichhane2004.com.np/#work">
+  <img src="assets/polyhue.svg" width="100%" alt="Polyhue: Color Sort Puzzle — an offline water-sort puzzle game for Android. Kotlin, Jetpack Compose, Room, Next.js level editor. In closed testing on Google Play." />
+</a>
+
+<a href="https://navo.com.np">
+  <img src="assets/pos.svg" width="100%" alt="POS & Inventory Management System — a point-of-sale platform with inventory management. Next.js, Spring Boot, PostgreSQL." />
+</a>
+
+<br />
+<br />
+
+<img src="assets/section-activity.svg" width="100%" alt="04 — Activity: Shipping, one commit at a time" />
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Prabesh2-004&background=0B0B0B&border=1F1F1F&stroke=1F1F1F&ring=7DD3A8&fire=7DD3A8&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=7DD3A8&sideLabels=A1A1AA&dates=8B8B94&border_radius=18&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub contribution streak" />
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Prabesh2-004/Prabesh2-004/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Prabesh2-004/Prabesh2-004/output/snake-light.svg" />
+  <img src="https://raw.githubusercontent.com/Prabesh2-004/Prabesh2-004/output/snake-dark.svg" width="100%" alt="Contribution graph being eaten by a snake" />
+</picture>
+
+<br />
+<br />
+
+<a href="mailto:mrprabeshlc@gmail.com">
+  <img src="assets/footer.svg" width="100%" alt="Let's build something. Email mrprabeshlc@gmail.com" />
+</a>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=prabesh2-004&label=profile%20views&color=7DD3A8&style=flat-square" alt="Profile views" />
+</p>

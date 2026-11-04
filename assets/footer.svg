@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Let's build something. Email mrprabeshlc@gmail.com">
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="360" rx="24" /></clipPath>
+    <radialGradient id="glow" cx="50%" cy="100%" r="55%">
+      <stop offset="0%" stop-color="#7DD3A8" stop-opacity=".18" />
+      <stop offset="100%" stop-color="#7DD3A8" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="word" x1="0" y1="230" x2="0" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#232323" />
+      <stop offset="100%" stop-color="#232323" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="360" fill="#080808" />
+    <rect width="1200" height="360" fill="url(#glow)" />
+    <text x="600" y="420" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Helvetica Neue&quot;, Ubuntu, Arial, sans-serif" font-size="260" font-weight="800" letter-spacing="-14" fill="url(#word)" text-anchor="middle">Prabesh</text>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="359" rx="24" fill="none" stroke="#1F1F1F" />
+  <text x="600" y="64" font-family="ui-monospace, SFMono-Regular, &quot;JetBrains Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="14" fill="#7DD3A8" text-anchor="middle">05 — Contact</text>
+  <text x="600" y="134" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Helvetica Neue&quot;, Ubuntu, Arial, sans-serif" font-size="60" font-weight="700" letter-spacing="-2.5" fill="#FFFFFF" text-anchor="middle">Let’s build something.</text>
+  <rect x="436" y="168" width="328" height="52" rx="26" fill="#7DD3A8" />
+  <text x="600" y="200" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Helvetica Neue&quot;, Ubuntu, Arial, sans-serif" font-size="18" font-weight="600" fill="#06140D" text-anchor="middle">mrprabeshlc@gmail.com  ↗</text>
+</svg>

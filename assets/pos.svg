@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="116" viewBox="0 0 1200 116" role="img" aria-label="POS and Inventory Management System — A point-of-sale platform with inventory management. Next.js, Spring Boot, PostgreSQL.">
+  <rect x=".5" y=".5" width="1199" height="115" rx="20" fill="#111111" stroke="#1F1F1F" />
+  <text x="40" y="52" font-family="ui-monospace, SFMono-Regular, &quot;JetBrains Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="14" fill="#7DD3A8">02</text>
+  <text x="96" y="52" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Helvetica Neue&quot;, Ubuntu, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="-.5" fill="#FFFFFF">POS &amp; Inventory Management System</text>
+  <text x="96" y="82" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Helvetica Neue&quot;, Ubuntu, Arial, sans-serif" font-size="16" fill="#A1A1AA">A point-of-sale platform with inventory management.</text>
+  <text x="1110" y="52" font-family="ui-monospace, SFMono-Regular, &quot;JetBrains Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="13" fill="#8B8B94" text-anchor="end">Next.js · Spring Boot · PostgreSQL</text>
+  <g transform="translate(1136 36)" fill="none" stroke="#8B8B94" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 5h14v14M5 19 19 5" />
+  </g>
+</svg>
